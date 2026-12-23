@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,Accept all 24 jobs; Station 2 total wait 11 min (hand trace),Accepted 24 jobs; Station 2 total wait 11 min,Pass,tests/T01.log; output/schedule.csv
+T02,Missing or empty input,(a) Blank process_min rejected (b) header-only file rejected,(a) C07 line 2 missing process_min (b) C07 no records,Pass,tests/T02a.log; tests/T02b.log
+T03,Constraint violation,(a) process_min -5 breaks C10 (b) 5 jobs at minute 0 on one station breaks C06,(a) C10 line 2 rejected (b) C06 4 waiting at minute 0,Pass,tests/T03a.log; tests/T03b.log

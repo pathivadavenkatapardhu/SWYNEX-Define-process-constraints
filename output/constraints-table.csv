@@ -1,0 +1,12 @@
+id,area,constraint,type,basis,checked_by_script
+C01,Stations,Valid stations are Station 1 to Station 5,hard,Observed in data,yes
+C02,Capacity,Each station processes 1 job at a time,hard,Assumption,yes
+C03,Routing,A job runs only at its listed station,hard,Assumption,yes
+C04,Queue order,When free a station takes highest priority then earliest arrival then job_id,rule,Assumption,yes
+C05,Preemption,A started job is never interrupted,rule,Assumption,yes
+C06,Queue limit,At most 3 jobs waiting per station,hard,Assumption,yes
+C07,Required data,All 5 fields present and not blank; file has at least 1 record,hard,Learning guide: no silent replacement,yes
+C08,Identifier,job_id is unique text,hard,Data dictionary plus assumption on uniqueness,yes
+C09,Arrival,arrival_min is a whole number from 0 to 60 minutes,hard,Assumption (data spans 1 to 60),yes
+C10,Processing,process_min is a whole number greater than 0 (minutes),hard,Assumption,yes
+C11,Priority,priority is high or medium or low,hard,Observed in data,yes

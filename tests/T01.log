@@ -1,0 +1,6 @@
+ACCEPTED: 24 jobs, total wait 33 min, max wait 9 min
+Station 1: 5 jobs, busy 30 min, finish 61, total wait 3
+Station 2: 5 jobs, busy 28 min, finish 59, total wait 11
+Station 3: 5 jobs, busy 26 min, finish 69, total wait 3
+Station 4: 5 jobs, busy 26 min, finish 67, total wait 10
+Station 5: 4 jobs, busy 25 min, finish 59, total wait 6

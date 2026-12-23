@@ -1,0 +1,6 @@
+job_id,station,arrival_min,process_min,priority
+SYN-1,Station 1,0,10,medium
+SYN-2,Station 1,0,10,medium
+SYN-3,Station 1,0,10,medium
+SYN-4,Station 1,0,10,medium
+SYN-5,Station 1,0,10,medium
